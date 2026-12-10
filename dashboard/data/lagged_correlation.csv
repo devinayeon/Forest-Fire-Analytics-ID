@@ -1,0 +1,51 @@
+provinsi,variabel,minggu_sebelumnya,spearman_rho,n
+Kalimantan Barat,Curah hujan,1,-0.20336990077427844,18232
+Kalimantan Barat,Kelembapan,1,-0.12813159245636618,18232
+Kalimantan Barat,Curah hujan,2,-0.1997487353776758,18179
+Kalimantan Barat,Kelembapan,2,-0.10229158246369822,18179
+Kalimantan Barat,Curah hujan,4,-0.20207644420648713,18073
+Kalimantan Barat,Kelembapan,4,-0.08784114154092515,18073
+Kalimantan Barat,Curah hujan,8,-0.2529663122217164,17861
+Kalimantan Barat,Kelembapan,8,-0.06590804177550562,17861
+Kalimantan Barat,Curah hujan,12,-0.24654527497547396,17649
+Kalimantan Barat,Kelembapan,12,-0.020992461095847733,17649
+Kalimantan Tengah,Curah hujan,1,-0.23890075240704794,15480
+Kalimantan Tengah,Kelembapan,1,-0.19181180522454638,15480
+Kalimantan Tengah,Curah hujan,2,-0.26139017431971584,15435
+Kalimantan Tengah,Kelembapan,2,-0.1842744421987547,15435
+Kalimantan Tengah,Curah hujan,4,-0.3017851390874249,15345
+Kalimantan Tengah,Kelembapan,4,-0.17508592232820078,15345
+Kalimantan Tengah,Curah hujan,8,-0.3468392394430979,15165
+Kalimantan Tengah,Kelembapan,8,-0.15152279506493163,15165
+Kalimantan Tengah,Curah hujan,12,-0.3631282780677167,14985
+Kalimantan Tengah,Kelembapan,12,-0.1209316090936735,14985
+Sumatera Selatan,Curah hujan,1,-0.3022956920319419,7912
+Sumatera Selatan,Kelembapan,1,-0.2328610094239279,7912
+Sumatera Selatan,Curah hujan,2,-0.33170281217028147,7889
+Sumatera Selatan,Kelembapan,2,-0.2188447210084172,7889
+Sumatera Selatan,Curah hujan,4,-0.34851456359358196,7843
+Sumatera Selatan,Kelembapan,4,-0.19069036704277728,7843
+Sumatera Selatan,Curah hujan,8,-0.36981260108669867,7751
+Sumatera Selatan,Kelembapan,8,-0.13362426887957565,7751
+Sumatera Selatan,Curah hujan,12,-0.35658222737294304,7659
+Sumatera Selatan,Kelembapan,12,-0.06912700020393288,7659
+Nusa Tenggara Timur,Curah hujan,1,-0.3377132708407969,15824
+Nusa Tenggara Timur,Kelembapan,1,-0.3460851655987367,15824
+Nusa Tenggara Timur,Curah hujan,2,-0.36328128133891274,15778
+Nusa Tenggara Timur,Kelembapan,2,-0.3507025913007657,15778
+Nusa Tenggara Timur,Curah hujan,4,-0.39370307918497155,15686
+Nusa Tenggara Timur,Kelembapan,4,-0.347679866233701,15686
+Nusa Tenggara Timur,Curah hujan,8,-0.41907121216691046,15502
+Nusa Tenggara Timur,Kelembapan,8,-0.32369625648904643,15502
+Nusa Tenggara Timur,Curah hujan,12,-0.4127206037577128,15318
+Nusa Tenggara Timur,Kelembapan,12,-0.2863940912817806,15318
+Riau,Curah hujan,1,-0.19848162549272055,10664
+Riau,Kelembapan,1,-0.05699405272038234,10664
+Riau,Curah hujan,2,-0.1949885841163591,10633
+Riau,Kelembapan,2,-0.051454194722004465,10633
+Riau,Curah hujan,4,-0.20243924636050403,10571
+Riau,Kelembapan,4,-0.041456486801658185,10571
+Riau,Curah hujan,8,-0.2071338846598253,10447
+Riau,Kelembapan,8,-0.020161324587788344,10447
+Riau,Curah hujan,12,-0.1830475547321336,10323
+Riau,Kelembapan,12,0.0018171569881240712,10323

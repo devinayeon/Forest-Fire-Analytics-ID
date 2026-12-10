@@ -1,0 +1,35 @@
+﻿peringkat,provinsi,deteksi_modis,persen,persen_kumulatif,deteksi_semua_sensor
+1,Kalimantan Barat,32124,14.29,14.29,107172
+2,Kalimantan Tengah,30655,13.63,27.92,72182
+3,Sumatera Selatan,20209,8.99,36.91,59031
+4,Nusa Tenggara Timur,18341,8.16,45.07,80950
+5,Riau,16575,7.37,52.44,28030
+6,Papua,12680,5.64,58.08,49121
+7,Kalimantan Timur,12020,5.35,63.43,41834
+8,Jambi,9147,4.07,67.5,17858
+9,Kalimantan Selatan,8250,3.67,71.17,31047
+10,Sulawesi Selatan,6855,3.05,74.22,20508
+11,Jawa Timur,6789,3.02,77.24,28681
+12,Nusa Tenggara Barat,5854,2.6,79.84,28703
+13,Sulawesi Tenggara,5269,2.34,82.17999999999999,18628
+14,Lampung,4983,2.22,84.39999999999999,14381
+15,Sulawesi Tengah,4598,2.05,86.45,20631
+16,Kepulauan Bangka Belitung,3657,1.63,88.08,12958
+17,Maluku,3325,1.48,89.56,13920
+18,Maluku Utara,2877,1.28,90.84,13160
+19,Sumatera Utara,2816,1.25,92.09,11943
+20,Jawa Barat,2533,1.13,93.22,8954
+21,Jawa Tengah,2467,1.1,94.32,11711
+22,Sumatera Barat,2234,0.99,95.31,11947
+23,Kalimantan Utara,2099,0.93,96.24,6813
+24,Aceh,1634,0.73,96.97,8697
+25,Sulawesi Utara,1541,0.69,97.66,4042
+26,Kepulauan Riau,1223,0.54,98.2,1983
+27,Bengkulu,1120,0.5,98.7,5100
+28,Papua Barat,753,0.33,99.03,2441
+29,Sulawesi Barat,742,0.33,99.36,3171
+30,Banten,699,0.31,99.67,4686
+31,Gorontalo,596,0.27,99.94,2897
+32,Bali,95,0.04,99.98,490
+33,Daerah Istimewa Yogyakarta,41,0.02,100.0,137
+34,DKI Jakarta,32,0.01,100.00999999999999,178

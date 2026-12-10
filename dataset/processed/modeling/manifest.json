@@ -1,0 +1,48 @@
+{
+  "unit_analisis": "grid NASA POWER (0,5 x 0,625 derajat) x minggu Senin-Minggu (UTC)",
+  "wilayah": [
+    "Kalimantan Barat",
+    "Kalimantan Tengah",
+    "Sumatera Selatan",
+    "Nusa Tenggara Timur",
+    "Riau"
+  ],
+  "sensor_target": "NASA-MODIS",
+  "target": "target_hotspot_next_week",
+  "definisi_target": "jumlah deteksi hotspot MODIS SiPongi pada minggu setelah minggu fitur",
+  "fitur": [
+    "temperature_mean_week",
+    "temperature_max_week",
+    "temperature_min_week",
+    "humidity_mean_week",
+    "rainfall_sum_week",
+    "dry_days_week",
+    "wind_speed_mean_week",
+    "solar_radiation_mean_week",
+    "rainfall_sum_4w",
+    "temperature_mean_4w",
+    "humidity_mean_4w",
+    "hotspot_count_week",
+    "hotspot_lag_1w",
+    "hotspot_lag_2w",
+    "hotspot_lag_4w",
+    "target_week_sin",
+    "target_week_cos",
+    "grid_latitude",
+    "grid_longitude"
+  ],
+  "split_temporal": {
+    "train": "target <= 2023-12-31",
+    "validation": "2024",
+    "test": "2025"
+  },
+  "grid": 198,
+  "baris_grid_minggu": 72072,
+  "baris_pemodelan": 62370,
+  "hari_celah_observasi_wib": 79,
+  "catatan": [
+    "Tanggal tanpa catatan nasional diberi status tidak diketahui, bukan nol.",
+    "Tidak ada imputasi; baris dengan fitur/target tidak lengkap dikeluarkan.",
+    "Nilai nol berarti tidak ada deteksi MODIS tercatat, bukan bukti tidak ada kebakaran."
+  ]
+}

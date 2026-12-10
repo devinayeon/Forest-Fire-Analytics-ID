@@ -1,0 +1,6 @@
+﻿model,MAE,RMSE,Poisson_deviance,R2
+XGBoost Poisson,1.2382,5.5533,3.065,0.0798
+Random Forest,1.3178,5.5803,3.0838,0.0709
+XGBoost tanpa riwayat hotspot,1.5099,6.083,3.9463,-0.1041
+Klimatologi grid-bulan,2.3479,9.0454,4.9912,-1.4413
+Persistensi,1.307,6.7504,12.0016,-0.3596

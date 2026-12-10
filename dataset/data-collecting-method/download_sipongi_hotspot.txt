@@ -1,0 +1,5 @@
+Data hotspot diambil dari situs SiPongi milik Kementrian Kehutanan dengan rentang tahun 2019-2025 dan diambil per hari.
+
+Link sumber : https://sipongi.gakkum.kehutanan.go.id/sebaran-titik-panas
+
+Sudah ada fitur unduh, tapi webnya lemot bahkan internal server error ketika memilih range yang > 2 tahun. Jadinya mengunduh manual tiap tahunnya.

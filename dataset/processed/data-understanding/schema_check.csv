@@ -1,0 +1,22 @@
+dataset,required_column,available
+SiPongi event-level,Provinsi,True
+SiPongi event-level,Kab Kota,True
+SiPongi event-level,Kecamatan,True
+SiPongi event-level,Desa,True
+SiPongi event-level,Tanggal,True
+SiPongi event-level,Waktu,True
+SiPongi event-level,Satelit,True
+SiPongi event-level,Confidence,True
+SiPongi event-level,Latitude,True
+SiPongi event-level,Longitude,True
+SiPongi event-level,NASA_Date_UTC,True
+SiPongi event-level,POWER_Grid_ID,True
+NASA POWER grid-day,NASA_Date_UTC,True
+NASA POWER grid-day,POWER_Grid_ID,True
+NASA POWER grid-day,T2M,True
+NASA POWER grid-day,T2M_MAX,True
+NASA POWER grid-day,T2M_MIN,True
+NASA POWER grid-day,RH2M,True
+NASA POWER grid-day,PRECTOTCORR,True
+NASA POWER grid-day,WS10M,True
+NASA POWER grid-day,ALLSKY_SFC_SW_DWN,True

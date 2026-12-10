@@ -1,0 +1,20 @@
+fitur,label,kelompok,kenaikan_deviance,std
+hotspot_count_week,Hotspot minggu ini,Riwayat hotspot,0.529544448852539,0.015649059662060767
+humidity_mean_4w,Kelembapan (4 minggu),Meteorologi,0.275899600982666,0.04710105444144161
+target_week_cos,Musim (cos minggu),Musim & lokasi,0.2364253044128418,0.027142535360825514
+target_week_sin,Musim (sin minggu),Musim & lokasi,0.13264408111572265,0.013205195568105043
+grid_latitude,Lintang grid,Musim & lokasi,0.10525393486022949,0.013129543392903073
+hotspot_lag_2w,Hotspot 2 minggu lalu,Riwayat hotspot,0.0997779369354248,0.013250038950291502
+temperature_mean_4w,Temperatur rata-rata (4 minggu),Meteorologi,0.05405073165893555,0.01399680468573952
+hotspot_lag_4w,Hotspot 4 minggu lalu,Riwayat hotspot,0.04587564468383789,0.007788762746334781
+temperature_max_week,Temperatur maksimum (minggu),Meteorologi,0.03134551048278809,0.005181432318799859
+wind_speed_mean_week,Kecepatan angin (minggu),Meteorologi,0.030838966369628906,0.01098696740450352
+temperature_min_week,Temperatur minimum (minggu),Meteorologi,0.025708675384521484,0.012891383726349076
+rainfall_sum_week,Curah hujan (minggu),Meteorologi,0.015021991729736329,0.008755203381023358
+rainfall_sum_4w,Curah hujan (4 minggu),Meteorologi,0.012721681594848632,0.007183296356382337
+temperature_mean_week,Temperatur rata-rata (minggu),Meteorologi,0.012302112579345704,0.01952545691771915
+solar_radiation_mean_week,Radiasi matahari (minggu),Meteorologi,0.008887243270874024,0.00862857562925895
+grid_longitude,Bujur grid,Musim & lokasi,0.008740949630737304,0.003921545982068501
+hotspot_lag_1w,Hotspot 1 minggu lalu,Riwayat hotspot,0.002514505386352539,0.006612264222915346
+dry_days_week,Hari kering (minggu),Meteorologi,-0.007887601852416992,0.004725769635960526
+humidity_mean_week,Kelembapan (minggu),Meteorologi,-0.016304779052734374,0.02032437177607469

@@ -1,0 +1,4 @@
+﻿temporal_split,baris,grid,minggu_target_awal,minggu_target_akhir,rata_target,maks_target,persen_nol
+train,41778,198,2019-02-11,2023-12-25,2.2693283546364116,803,77.0
+validation,10494,198,2024-01-01,2024-12-30,1.046407470935773,223,80.3
+test,10098,198,2025-01-06,2025-12-22,0.8521489403842345,189,84.0

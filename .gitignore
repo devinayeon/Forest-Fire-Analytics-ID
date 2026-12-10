@@ -1,0 +1,17 @@
+# Environment and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.ruff_cache/
+
+# Laporan, proposal, and the writing guide are not shared with other teams
+laporan/
+Buku-PPKI-UNEJ.pdf
+
+# Large data: shared through the ZIP package only (see README, "Data berukuran besar")
+dataset/sipongi-hotspots/
+dataset/nasa-power-meteorologis/nasa_power_daily_by_sipongi_grid_20190101_20251231.csv
+dataset/nasa-power-meteorologis/sipongi_hotspots_with_nasa_power.csv
+dataset/processed/cleaned/*.csv
+!dataset/processed/cleaned/cleaning_summary.csv
+dataset/data-administratif/indonesia_adm2.geojson

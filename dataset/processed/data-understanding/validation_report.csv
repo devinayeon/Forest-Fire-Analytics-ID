@@ -1,0 +1,10 @@
+check,flagged_rows,note
+Latitude di luar kisaran Indonesia (-11 sampai 7),0,Periksa koordinat dan CRS.
+Longitude di luar kisaran Indonesia (94 sampai 142),0,Periksa koordinat dan CRS.
+Tanggal SiPongi gagal diparse,0,Periksa format tanggal sumber.
+NASA_Date_UTC gagal diparse,0,Periksa format tanggal NASA.
+POWER_Grid_ID kosong,0,Diperlukan untuk integrasi grid.
+Confidence di luar Low/Medium/High,0,Periksa kategori confidence yang tidak standar.
+Kelembapan di luar 0–100,0,Nilai RH2M seharusnya dalam persen.
+Curah hujan negatif,0,Periksa nilai parameter dan metadata.
+Kecepatan angin negatif,0,Periksa nilai parameter dan metadata.

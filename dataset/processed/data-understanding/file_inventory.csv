@@ -1,0 +1,6 @@
+dataset,path,exists,size_mb
+SiPongi + NASA POWER (event-level),D:\Kuliah\Kuliah Semester 5\Data Science\Final Project\dataset\nasa-power-meteorologis\sipongi_hotspots_with_nasa_power.csv,True,162.71
+NASA POWER daily per grid,D:\Kuliah\Kuliah Semester 5\Data Science\Final Project\dataset\nasa-power-meteorologis\nasa_power_daily_by_sipongi_grid_20190101_20251231.csv,True,224.62
+geoBoundaries ADM1,D:\Kuliah\Kuliah Semester 5\Data Science\Final Project\dataset\data-administratif\indonesia_adm1.geojson,True,14.61
+geoBoundaries ADM2,D:\Kuliah\Kuliah Semester 5\Data Science\Final Project\dataset\data-administratif\indonesia_adm2.geojson,True,151.52
+NASA POWER parameter metadata (optional),D:\Kuliah\Kuliah Semester 5\Data Science\Final Project\dataset\nasa-power-meteorologis\nasa_power_parameter_metadata_by_grid.json,True,0.62

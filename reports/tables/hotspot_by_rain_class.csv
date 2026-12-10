@@ -1,0 +1,26 @@
+﻿province,kelas_hujan_4w,rata_hotspot,persen_minggu_aktif,n
+Kalimantan Barat,< 50,26.686,76.471,102
+Kalimantan Barat,50-100,11.638,48.973,633
+Kalimantan Barat,100-200,3.414,30.866,3431
+Kalimantan Barat,200-400,0.845,13.385,11162
+Kalimantan Barat,> 400,0.54,8.506,2798
+Kalimantan Tengah,< 50,30.293,65.617,413
+Kalimantan Tengah,50-100,12.659,47.503,821
+Kalimantan Tengah,100-200,1.305,19.767,3769
+Kalimantan Tengah,200-400,0.233,7.815,8983
+Kalimantan Tengah,> 400,0.064,4.345,1404
+Nusa Tenggara Timur,< 50,2.253,38.37,6995
+Nusa Tenggara Timur,50-100,0.683,18.753,2293
+Nusa Tenggara Timur,100-200,0.206,8.738,3216
+Nusa Tenggara Timur,200-400,0.085,4.705,2912
+Nusa Tenggara Timur,> 400,0.089,3.797,316
+Riau,< 50,23.254,82.84,169
+Riau,50-100,8.65,59.935,614
+Riau,100-200,1.223,32.775,3521
+Riau,200-400,0.564,21.964,5723
+Riau,> 400,0.456,15.826,575
+Sumatera Selatan,< 50,21.451,81.391,532
+Sumatera Selatan,50-100,6.315,54.101,695
+Sumatera Selatan,100-200,0.846,27.671,2555
+Sumatera Selatan,200-400,0.286,15.08,3866
+Sumatera Selatan,> 400,0.436,18.349,218

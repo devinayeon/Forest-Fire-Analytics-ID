@@ -1,0 +1,19 @@
+﻿provinsi,model,n,rata_aktual,MAE,RMSE,Poisson_deviance,R2
+Kalimantan Barat,XGBoost Poisson,2703,1.4576,2.1086,7.9152,5.3812,0.0058
+Kalimantan Barat,Persistensi,2703,1.4576,2.1953,10.0489,22.2488,-0.6026
+Kalimantan Barat,Klimatologi grid-bulan,2703,1.4576,2.472,8.6592,5.1438,-0.1899
+Kalimantan Tengah,XGBoost Poisson,2295,0.3251,0.6589,1.943,1.5708,-0.2871
+Kalimantan Tengah,Persistensi,2295,0.3251,0.5002,2.2295,6.3319,-0.6947
+Kalimantan Tengah,Klimatologi grid-bulan,2295,0.3251,2.6564,9.5136,5.2896,-29.8572
+Sumatera Selatan,XGBoost Poisson,1173,0.7255,1.0157,2.3688,2.1309,-0.1397
+Sumatera Selatan,Persistensi,1173,0.7255,1.0332,2.744,11.1034,-0.5292
+Sumatera Selatan,Klimatologi grid-bulan,1173,0.7255,3.0232,9.3898,5.8378,-16.9068
+Nusa Tenggara Timur,XGBoost Poisson,2346,0.8171,0.7653,2.2507,1.2307,0.4875
+Nusa Tenggara Timur,Persistensi,2346,0.8171,0.7477,2.584,4.5044,0.3245
+Nusa Tenggara Timur,Klimatologi grid-bulan,2346,0.8171,0.9829,2.578,1.693,0.3276
+Riau,XGBoost Poisson,1581,0.728,1.0621,4.5433,2.3508,0.1571
+Riau,Persistensi,1581,0.728,0.9956,5.5425,7.7048,-0.2544
+Riau,Klimatologi grid-bulan,1581,0.728,2.1771,5.9885,5.2685,-0.4643
+Lima provinsi,XGBoost Poisson,10098,0.8521,1.1763,4.7632,2.6989,0.0702
+Lima provinsi,Persistensi,10098,0.8521,1.1509,5.9494,10.9371,-0.4505
+Lima provinsi,Klimatologi grid-bulan,10098,0.8521,2.1858,7.6185,4.4754,-1.3785

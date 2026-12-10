@@ -1,0 +1,6 @@
+﻿provinsi,rata_hotspot_jul_okt,rata_hotspot_lain,rasio,rata_hujan_jul_okt_mm,rata_hujan_lain_mm,mann_whitney_p
+Kalimantan Barat,5.0088,0.2446,20.4812,64.3583,75.1642,0.0
+Kalimantan Tengah,5.4942,0.2208,24.8843,47.7372,70.688,0.0
+Sumatera Selatan,6.2255,0.5837,10.6658,32.7946,60.8297,0.0
+Nusa Tenggara Timur,2.8507,0.3341,8.5323,6.0202,36.7258,0.0
+Riau,2.6262,1.0991,2.3893,52.5776,62.1984,0.0

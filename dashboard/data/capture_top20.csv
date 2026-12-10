@@ -1,0 +1,6 @@
+model,persen_deteksi_tertangkap_top20
+XGBoost Poisson,42.556653108657756
+Random Forest,41.90586868099942
+Persistensi,37.931435212085994
+XGBoost tanpa riwayat hotspot,34.026728646135965
+Klimatologi grid-bulan,29.517722254503198

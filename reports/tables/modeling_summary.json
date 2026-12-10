@@ -1,0 +1,47 @@
+{
+  "model_terbaik": "XGBoost Poisson",
+  "parameter_xgboost": {
+    "max_depth": 3,
+    "min_child_weight": 1,
+    "n_estimators": 828,
+    "learning_rate": 0.05
+  },
+  "parameter_random_forest": {
+    "min_samples_leaf": 20,
+    "max_features": 0.33,
+    "n_estimators": 300
+  },
+  "minggu_puncak_test": "2025-09-22",
+  "metrik_test": {
+    "Random Forest": {
+      "MAE": 1.182,
+      "RMSE": 4.6882,
+      "Poisson_deviance": 2.5914,
+      "R2": 0.0993
+    },
+    "XGBoost Poisson": {
+      "MAE": 1.1763,
+      "RMSE": 4.7632,
+      "Poisson_deviance": 2.6989,
+      "R2": 0.0702
+    },
+    "XGBoost tanpa riwayat hotspot": {
+      "MAE": 1.2392,
+      "RMSE": 4.6219,
+      "Poisson_deviance": 2.9527,
+      "R2": 0.1246
+    },
+    "Klimatologi grid-bulan": {
+      "MAE": 2.1858,
+      "RMSE": 7.6185,
+      "Poisson_deviance": 4.4754,
+      "R2": -1.3785
+    },
+    "Persistensi": {
+      "MAE": 1.1509,
+      "RMSE": 5.9494,
+      "Poisson_deviance": 10.9371,
+      "R2": -0.4505
+    }
+  }
+}

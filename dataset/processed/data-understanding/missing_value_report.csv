@@ -1,0 +1,36 @@
+dataset,column,missing_count,missing_pct,dtype
+SiPongi event-level,Kecamatan,5144,0.6914,str
+SiPongi event-level,Desa,4631,0.6225,str
+SiPongi event-level,Kab Kota,14,0.0019,str
+SiPongi event-level,PRECTOTCORR,3,0.0004,float64
+SiPongi event-level,ALLSKY_SFC_SW_DWN,3,0.0004,float64
+SiPongi event-level,RH2M,3,0.0004,float64
+SiPongi event-level,T2M_MAX,3,0.0004,float64
+SiPongi event-level,T2M_MIN,3,0.0004,float64
+SiPongi event-level,T2M,3,0.0004,float64
+SiPongi event-level,WS10M,3,0.0004,float64
+SiPongi event-level,Waktu,0,0.0,str
+SiPongi event-level,Tanggal,0,0.0,datetime64[ns]
+SiPongi event-level,Provinsi,0,0.0,str
+SiPongi event-level,Satelit,0,0.0,str
+SiPongi event-level,POWER_Grid_Latitude,0,0.0,float64
+SiPongi event-level,POWER_Grid_ID,0,0.0,string
+SiPongi event-level,NASA_Date_UTC,0,0.0,datetime64[ns]
+SiPongi event-level,source_file,0,0.0,str
+SiPongi event-level,Longitude,0,0.0,float64
+SiPongi event-level,Latitude,0,0.0,float64
+SiPongi event-level,Confidence,0,0.0,str
+SiPongi event-level,POWER_Grid_Longitude,0,0.0,float64
+NASA POWER grid-day,POWER_Grid_ID,0,0.0,string
+NASA POWER grid-day,POWER_Grid_Latitude,0,0.0,float64
+NASA POWER grid-day,POWER_Grid_Longitude,0,0.0,float64
+NASA POWER grid-day,NASA_Returned_Latitude,0,0.0,float64
+NASA POWER grid-day,NASA_Returned_Longitude,0,0.0,float64
+NASA POWER grid-day,NASA_Date_UTC,0,0.0,datetime64[ns]
+NASA POWER grid-day,T2M,0,0.0,float64
+NASA POWER grid-day,T2M_MAX,0,0.0,float64
+NASA POWER grid-day,T2M_MIN,0,0.0,float64
+NASA POWER grid-day,RH2M,0,0.0,float64
+NASA POWER grid-day,PRECTOTCORR,0,0.0,float64
+NASA POWER grid-day,WS10M,0,0.0,float64
+NASA POWER grid-day,ALLSKY_SFC_SW_DWN,0,0.0,float64
